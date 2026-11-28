@@ -21,8 +21,6 @@ class Employee:
     def __str__(self):
         return f"Id={self.id} NAme={self.name} Sal={self.sal}"
     
-    
-    
     def calSal(self):
         print("Final Sal of Employee=",self.sal)
 
