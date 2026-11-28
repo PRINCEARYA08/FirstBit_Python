@@ -22,7 +22,7 @@ class Employee(ABC):
     def __str__(self):
         return f"Id={self.id} NAme={self.name} Sal={self.sal}"
     
-    #@abstractmethod
+    @abstractmethod
     def calSal(self):
         pass
         
