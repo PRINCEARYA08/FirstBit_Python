@@ -1,9 +1,31 @@
-class EmpManage():
+from hr import Hr
+from dev import Dev
+class EmpManage:
     empdetails = {}
     def addEmp(self):
-        print("I am in Add Emp")
+        emp=None  # variable initialization
+        eid = int(input("Enter employee id: "))
+        if eid in EmpManage.empdetails: # check in dictionary if employee id already exists
+            print("Employee id already exists. Please try again.")
+        else:
+            ename = input("Enter employee name: ")
+            sal = float(input("Enter employee salary: "))
+            ch=int(input("1.For Hr\n2 for Dev"))
+            if ch==1:
+                com=float(input("Enter commission of Hr: "))
+                emp=Hr(eid,ename,sal,com)
+            elif ch==2:
+                bonus=float(input("Enter bonus of Developer: "))
+                emp=Dev(eid,ename,sal,bonus)
+            else:
+                print("Invalid choice. Please try again.")
+                
+            
+            EmpManage.empdetails[eid] =emp #{"name": ename, "salary": sal}
+            print("Employee added successfully.")
+            
     def displayEmp(self):
-        print("I am in Display Emp")
+        print(EmpManage.empdetails)
     def searchEmp(self):
         print("I am in Search Emp")
     def updateEmp(self):
