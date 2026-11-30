@@ -1,5 +1,17 @@
+from empmanage import EmpManage
 class Main:
+    def login():
+        uid=input("Enter your user id: ")
+        password=input("Enter your password: ")
+        if uid=="admin" and password=="1234":
+            m=Main()
+            m.showMenu()    
+            # print("Login successful")
+        else:
+            print("Invalid user id or password")
+            
     def showMenu(self):
+        em=EmpManage()
         while True:
             print("1. Add Employee")
             print("2. Display Employee")
@@ -9,15 +21,15 @@ class Main:
             print("6. Exit")
             cho = int(input("Enter your choice: "))
             if cho == 1:
-                print("I am in Add Employee")
+                em.addEmp()
             elif cho == 2:
-                print("I am in Display Employee")
+                em.displayEmp()
             elif cho == 3:
-                print("I am in Search Employee")
+                em.searchEmp()
             elif cho == 4:
-                print("I am in Update Employee")
+                em.updateEmp()
             elif cho == 5:
-                print("I am in Delete Employee")
+                em.deleteEmp()
             elif cho == 6:
                 print("I am in Exit")
                 break
@@ -25,6 +37,4 @@ class Main:
                 print("Invalid choice. Please try again.")
                 
                 
-m=Main()
-m.showMenu()
-            
+Main.login()
