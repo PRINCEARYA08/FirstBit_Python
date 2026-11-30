@@ -4,6 +4,7 @@ class Main:
         uid=input("Enter your user id: ")
         password=input("Enter your password: ")
         if uid=="admin" and password=="1234":
+            
             m=Main()
             m.showMenu()    
             # print("Login successful")
@@ -11,7 +12,7 @@ class Main:
             print("Invalid user id or password")
             
     def showMenu(self):
-        em=EmpManage()
+        
         while True:
             print("1. Add Employee")
             print("2. Display Employee")
@@ -19,6 +20,9 @@ class Main:
             print("4. Update Employee")
             print("5. Delete Employee")
             print("6. Exit")
+            
+            em=EmpManage()  # object creation of EmpManage class
+            
             cho = int(input("Enter your choice: "))
             if cho == 1:
                 em.addEmp()
