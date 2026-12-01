@@ -48,8 +48,15 @@ class EmpManage:
             EmpManage.empdetails[eid].setName(newName)
             print("Employee name updated successfully...")
         #print("I am in Update Emp")
+        
     def deleteEmp(self):
-        print("I am in Delete Emp")
-    # def exit(self):
-    #     print("I am in Exit")
+        eid = int(input("Enter employee id to delete: "))
+        if eid in EmpManage.empdetails:
+            print(f"Employee with {eid} id is deleted successfully.")
+            del EmpManage.empdetails[eid]
+        else:
+            print("Employee with this id is not found.")
+            return
+        #print("I am in Delete Emp")
+
         
