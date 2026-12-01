@@ -25,7 +25,14 @@ class EmpManage:
             print("Employee added successfully.")
             
     def displayEmp(self):
-        print(EmpManage.empdetails)
+        if not EmpManage.empdetails:
+            print("Employee not Exist.")
+        else:
+            for value in EmpManage.empdetails.values():
+                print(f"{value}")
+            # print("Employee is exist:")
+        # print(EmpManage.empdetails)
+        
     def searchEmp(self):
         print("I am in Search Emp")
     def updateEmp(self):
