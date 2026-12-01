@@ -34,7 +34,13 @@ class EmpManage:
         # print(EmpManage.empdetails)
         
     def searchEmp(self):
-        print("I am in Search Emp")
+        eid = int(input("Enter employee id to search: "))
+        if eid in EmpManage.empdetails:
+            print(EmpManage.empdetails[eid])
+        else:
+            print("Employee with this id is not found.")
+        #print("I am in Search Emp")
+        
     def updateEmp(self):
         print("I am in Update Emp")
     def deleteEmp(self):
