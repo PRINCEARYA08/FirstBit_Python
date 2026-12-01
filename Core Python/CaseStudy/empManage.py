@@ -42,7 +42,12 @@ class EmpManage:
         #print("I am in Search Emp")
         
     def updateEmp(self):
-        print("I am in Update Emp")
+        eid = int(input("Enter employee id to update: "))
+        if eid in EmpManage.empdetails:
+            newName = input("Enter new employee name: ")
+            EmpManage.empdetails[eid].setName(newName)
+            print("Employee name updated successfully...")
+        #print("I am in Update Emp")
     def deleteEmp(self):
         print("I am in Delete Emp")
     # def exit(self):
