@@ -20,7 +20,7 @@ class Employee(ABC):
         self.sal=newsal
     
     def __str__(self):
-        return f"Id={self.id} NAme={self.name} Sal={self.sal}"
+        return f"Id={self.id} Name={self.name} Sal={self.sal}"
     
     @abstractmethod
     def calSal(self):
