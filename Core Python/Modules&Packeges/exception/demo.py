@@ -1,3 +1,6 @@
+# Import sys so sys.exit() is defined.
+import sys
+
 # no1=int(input("Enter first number: "))
 # no2=int(input("Enter the Number 2 "))
 # if no2!=0:
@@ -18,3 +21,11 @@ except Exception as e:
     print("Print i am in eXception as ",e)
 else:
     print("Their is no Exception... ")
+
+
+finally:
+    print("I am finally block... ")
+    sys.exit()
+    print("I am after finally block... Java ")
+    print("I am after finally block... Python")
+    print("I am after finally block... Cpp")
