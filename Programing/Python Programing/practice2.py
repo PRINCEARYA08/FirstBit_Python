@@ -1,3 +1,4 @@
-number = [1,2,3,4,5]
-for i in range(len(number)-1,-1,-1):
-    print(number[i])
+num1 = int(input("Enter first value: "))
+num2 = int(input("Enter second value: "))
+sum = num1 + num2
+print("Sum of two numbers is:", sum)
