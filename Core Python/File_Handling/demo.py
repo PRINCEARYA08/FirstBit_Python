@@ -1,0 +1,5 @@
+f=open("abc.txt",'r')
+#d=f.read()
+#d=f.readline()
+d=f.readlines()
+print(d)
