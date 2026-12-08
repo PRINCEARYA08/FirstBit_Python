@@ -1,0 +1,5 @@
+f=open("abcd.txt",'a+')
+print(f.tell())
+f.seek(0)
+print(f.read())
+f.write("database connectivity \n")
