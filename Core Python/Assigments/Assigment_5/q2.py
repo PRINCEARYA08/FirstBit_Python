@@ -1,15 +1,17 @@
-print("you have 3 students enter there marks: ")
-print=("enter student - 1 mark: ")
-sub1=int(input("enter Subject_1 mark: "))
-sub2=int(input("enter Subject_2 mark: "))
-sub3=int(input("enter Subject_3 mark: "))
+total_percentage = 0
+n = int(input("Enter number of students: "))
 
-total_student1=sub1+sub2+sub3
-total=total_student1/100
-print("Total marks of student 1 is: ",total)
 
-# print=("enter student - 2 mark: ")
+for i in range(1,n+1):
+    total_number=0
+    print(f"Enter Student {i} marks")
+    for j in range(1,6):
+        marks=int(input(f"Enter mark of subject {j}:"))
+        total_number=total_number+marks
+    persentage=1
+    percentage=(total_number / 500)*100
+    
+    print("Student", i,"total marks is",total_number, "and Percentage:", percentage, "%")
 
-# sub1=int(input("enter Subject_1 mark: "))
-# sub2=int(input("enter Subject_2 mark: "))
-# sub3=int(input("enter Subject_3 mark: "))
+    total_percentage = total_percentage + percentage
+print("Average Percentage of all students:", total_percentage/n, "%")
