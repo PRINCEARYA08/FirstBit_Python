@@ -18,7 +18,7 @@ t2 = Demo2()
 # t1.run()
 # t2.run()
 
-t1.start()
+t1.start()   # here start() call run internally and run() method is executed in a separate thread
 t2.start()
 
 t1.join()
