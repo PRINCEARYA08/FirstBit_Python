@@ -1,7 +1,10 @@
-n=5
+n=4
 for i in range(n):
     for j in range(1,n-i):
         print(" ",end="")
-    for k in range(i):
-        print(i,end=" ")
-    print()
+    num = 1
+
+    for j in range(i + 1):
+        print(num, end=" ")
+        num = num * (i - j) // (j + 1)
+    print()                                                                                              
